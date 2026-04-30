@@ -1,6 +1,8 @@
 {
   "home.title": "Out of Time Festival",
 
+  "logo.img": "assets/images/en/logo.png",
+
   "nav.home": "Home",
   "nav.lineup": "Lineup",
   "nav.genres": "Genres",
